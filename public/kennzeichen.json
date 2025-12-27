@@ -1,0 +1,3642 @@
+[
+  {
+    "code": "A",
+    "city": "Stadt Augsburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "AA",
+    "city": "Ostalbkreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "AB",
+    "city": "Stadt Aschaffenburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ABG",
+    "city": "Landkreis Altenburger Land\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "ABI",
+    "city": "Landkreis Anhalt-Bitterfeld\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "AC",
+    "city": "Städteregion Aachen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "AE",
+    "city": "Vogtlandkreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "AH",
+    "city": "Kreis Borken\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "AIB",
+    "city": "Landkreis München\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "AIC",
+    "city": "Landkreis Aichach-Friedberg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "AK",
+    "city": "Landkreis Altenkirchen (Westerwald)\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "ALF",
+    "city": "Landkreis Hildesheim\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "ALZ",
+    "city": "Landkreis Aschaffenburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "AM",
+    "city": "Stadt Amberg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "AN",
+    "city": "Stadt Ansbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ANA",
+    "city": "Erzgebirgskreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "ANG",
+    "city": "Landkreis Uckermark\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "ANK",
+    "city": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "AÖ",
+    "city": "Landkreis Altötting\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "AP",
+    "city": "Landkreis Weimarer Land\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "APD",
+    "city": "Landkreis Weimarer Land\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "ARN",
+    "city": "Ilm-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "ART",
+    "city": "Kyffhäuserkreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "AS",
+    "city": "Landkreis Amberg-Sulzbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ASL",
+    "city": "Salzlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "ASZ",
+    "city": "Erzgebirgskreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "AT",
+    "city": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "AU",
+    "city": "Erzgebirgskreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "AUR",
+    "city": "Landkreis Aurich\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "AW",
+    "city": "Landkreis Ahrweiler\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "AZ",
+    "city": "Landkreis Alzey-Worms\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "AZE",
+    "city": "Landkreis Anhalt-Bitterfeld\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "B",
+    "city": "Stadt Berlin\n",
+    "state": "Berlin"
+  },
+  {
+    "code": "BA",
+    "city": "Stadt Bamberg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "BAD",
+    "city": "Stadt Baden-Baden\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BAR",
+    "city": "Landkreis Barnim\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "BB",
+    "city": "Landkreis Böblingen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BBG",
+    "city": "Salzlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "BBL",
+    "city": "Brandenburg, Landesregierung, Landtag und Polizei[2]\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "BC",
+    "city": "Landkreis Biberach\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BCH",
+    "city": "Neckar-Odenwald-Kreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BD",
+    "city": "Deutscher Bundestag, Bundesrat, Bundespräsidialamt, Bundesregierung, Bundesministerien, Bundesfinanzverwaltung (z. B. Zoll) und Bundesverfassungsgericht[2]\n",
+    "state": "bundesweit"
+  },
+  {
+    "code": "BE",
+    "city": "Kreis Warendorf\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BED",
+    "city": "Landkreis Mittelsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "BEL",
+    "city": "Landkreis Potsdam-Mittelmark\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "BER",
+    "city": "Landkreis Barnim\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "BF",
+    "city": "Kreis Steinfurt\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BGD",
+    "city": "Landkreis Berchtesgadener Land\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "BGL",
+    "city": "Landkreis Berchtesgadener Land\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "BH",
+    "city": "Ortenaukreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BI",
+    "city": "Stadt Bielefeld\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BID",
+    "city": "Landkreis Marburg-Biedenkopf\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "BIN",
+    "city": "Landkreis Mainz-Bingen\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "BIR",
+    "city": "Landkreis Birkenfeld\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "BIT",
+    "city": "Eifelkreis Bitburg-Prüm\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "BIW",
+    "city": "Landkreis Bautzen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "BK",
+    "city": "Rems-Murr-Kreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BKS",
+    "city": "Landkreis Bernkastel-Wittlich\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "BL",
+    "city": "Zollernalbkreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BLB",
+    "city": "Kreis Siegen-Wittgenstein\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BLK",
+    "city": "Burgenlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "BM",
+    "city": "Rhein-Erft-Kreis\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BN",
+    "city": "Stadt Bonn\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BNA",
+    "city": "Landkreis Leipzig\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "BO",
+    "city": "Stadt Bochum\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BÖ",
+    "city": "Landkreis Börde\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "BOG",
+    "city": "Landkreis Straubing-Bogen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "BOH",
+    "city": "Kreis Borken\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BOR",
+    "city": "Kreis Borken\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BOT",
+    "city": "Stadt Bottrop\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BP",
+    "city": "Bundespolizei\n",
+    "state": "bundesweit"
+  },
+  {
+    "code": "BR",
+    "city": "Landkreis Karlsruhe\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BRA",
+    "city": "Landkreis Wesermarsch\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "BRB",
+    "city": "Stadt Brandenburg an der Havel\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "BRG",
+    "city": "Landkreis Jerichower Land\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "BRK",
+    "city": "Landkreis Bad Kissingen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "BRL",
+    "city": "Landkreis Goslar\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "BRV",
+    "city": "Landkreis Rotenburg (Wümme)\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "BS",
+    "city": "Stadt Braunschweig\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "BSB",
+    "city": "Landkreis Osnabrück\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "BSK",
+    "city": "Landkreis Oder-Spree\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "BT",
+    "city": "Stadt Bayreuth\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "BTF",
+    "city": "Landkreis Anhalt-Bitterfeld\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "BÜD",
+    "city": "Wetteraukreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "BUL",
+    "city": "Landkreis Amberg-Sulzbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "BÜR",
+    "city": "Kreis Paderborn\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "BÜS",
+    "city": "Gemeinde Büsingen am Hochrhein (Gemeinde im Landkreis Konstanz, deutsche Exklave in der Schweiz)\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BÜZ",
+    "city": "Landkreis Rostock\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "BW",
+    "city": "Wasserstraßen- und Schifffahrtsverwaltung des Bundes\n",
+    "state": "bundesweit"
+  },
+  {
+    "code": "BWL",
+    "city": "Baden-Württemberg, Landesregierung, Landtag und Polizei[2]\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "BYL",
+    "city": "Bayern, Landesregierung und Landtag\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "BZ",
+    "city": "Landkreis Bautzen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "C",
+    "city": "Stadt Chemnitz\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "CA",
+    "city": "Landkreis Oberspreewald-Lausitz\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "CAS",
+    "city": "Kreis Recklinghausen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "CB",
+    "city": "Stadt Cottbus\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "CE",
+    "city": "Landkreis Celle\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "CHA",
+    "city": "Landkreis Cham\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "CLP",
+    "city": "Landkreis Cloppenburg\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "CLZ",
+    "city": "Landkreis Goslar\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "CO",
+    "city": "Stadt Coburg und Landkreis Coburg (→ Zweckverband Zulassungsstelle Coburg)\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "COC",
+    "city": "Landkreis Cochem-Zell\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "COE",
+    "city": "Kreis Coesfeld\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "CR",
+    "city": "Landkreis Schwäbisch Hall\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "CUX",
+    "city": "Landkreis Cuxhaven\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "CW",
+    "city": "Landkreis Calw\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "D",
+    "city": "Stadt Düsseldorf\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "DA",
+    "city": "Landkreis Darmstadt-Dieburg und Stadt Darmstadt\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "DAH",
+    "city": "Landkreis Dachau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "DAN",
+    "city": "Landkreis Lüchow-Dannenberg\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "DAU",
+    "city": "Landkreis Vulkaneifel\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "DBR",
+    "city": "Landkreis Rostock\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "DD",
+    "city": "Stadt Dresden\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "DE",
+    "city": "Stadt Dessau-Roßlau\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "DEG",
+    "city": "Landkreis Deggendorf\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "DEL",
+    "city": "Stadt Delmenhorst\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "DGF",
+    "city": "Landkreis Dingolfing-Landau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "DH",
+    "city": "Landkreis Diepholz\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "DI",
+    "city": "Landkreis Darmstadt-Dieburg\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "DIL",
+    "city": "Lahn-Dill-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "DIN",
+    "city": "Kreis Wesel\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "DIZ",
+    "city": "Rhein-Lahn-Kreis\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "DKB",
+    "city": "Landkreis Ansbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "DL",
+    "city": "Landkreis Mittelsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "DLG",
+    "city": "Landkreis Dillingen an der Donau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "DM",
+    "city": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "DN",
+    "city": "Kreis Düren\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "DO",
+    "city": "Stadt Dortmund\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "DON",
+    "city": "Landkreis Donau-Ries\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "DS",
+    "city": "Schwarzwald-Baar-Kreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "DU",
+    "city": "Stadt Duisburg\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "DUD",
+    "city": "Landkreis Göttingen ohne die Stadt Göttingen\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "DÜW",
+    "city": "Landkreis Bad Dürkheim\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "DW",
+    "city": "Landkreis Sächsische Schweiz-Osterzgebirge\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "DZ",
+    "city": "Landkreis Nordsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "E",
+    "city": "Stadt Essen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "EA",
+    "city": "Wartburgkreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "EB",
+    "city": "Landkreis Nordsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "EBE",
+    "city": "Landkreis Ebersberg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "EBN",
+    "city": "Landkreis Haßberge\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "EBS",
+    "city": "Landkreis Bayreuth\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ECK",
+    "city": "Kreis Rendsburg-Eckernförde\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "ED",
+    "city": "Landkreis Erding\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "EE",
+    "city": "Landkreis Elbe-Elster\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "EF",
+    "city": "Stadt Erfurt\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "EG",
+    "city": "Landkreis Rottal-Inn\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "EH",
+    "city": "Landkreis Oder-Spree\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "EI",
+    "city": "Landkreis Eichstätt\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "EIC",
+    "city": "Landkreis Eichsfeld\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "EIL",
+    "city": "Landkreis Mansfeld-Südharz\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "EIN",
+    "city": "Landkreis Northeim\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "EIS",
+    "city": "Saale-Holzland-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "EL",
+    "city": "Landkreis Emsland\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "EM",
+    "city": "Landkreis Emmendingen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "EMD",
+    "city": "Stadt Emden\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "EMS",
+    "city": "Rhein-Lahn-Kreis\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "EN",
+    "city": "Ennepe-Ruhr-Kreis\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "ER",
+    "city": "Stadt Erlangen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ERB",
+    "city": "Odenwaldkreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "ERH",
+    "city": "Landkreis Erlangen-Höchstadt\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ERK",
+    "city": "Kreis Heinsberg\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "ERZ",
+    "city": "Erzgebirgskreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "ES",
+    "city": "Landkreis Esslingen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "ESB",
+    "city": "Landkreis Amberg-Sulzbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ESW",
+    "city": "Werra-Meißner-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "EU",
+    "city": "Kreis Euskirchen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "EW",
+    "city": "Landkreis Barnim\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "F",
+    "city": "Stadt Frankfurt am Main\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "FB",
+    "city": "Wetteraukreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "FD",
+    "city": "Landkreis Fulda\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "FDB",
+    "city": "Landkreis Aichach-Friedberg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "FDS",
+    "city": "Landkreis Freudenstadt\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "FEU",
+    "city": "Landkreis Ansbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "FF",
+    "city": "Stadt Frankfurt (Oder)\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "FFB",
+    "city": "Landkreis Fürstenfeldbruck\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "FG",
+    "city": "Landkreis Mittelsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "FI",
+    "city": "Landkreis Elbe-Elster\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "FKB",
+    "city": "Landkreis Waldeck-Frankenberg\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "FL",
+    "city": "Stadt Flensburg\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "FLÖ",
+    "city": "Landkreis Mittelsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "FN",
+    "city": "Bodenseekreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "FO",
+    "city": "Landkreis Forchheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "FOR",
+    "city": "Landkreis Spree-Neiße\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "FR",
+    "city": "Stadt Freiburg im Breisgau\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "FRG",
+    "city": "Landkreis Freyung-Grafenau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "FRI",
+    "city": "Landkreis Friesland\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "FRW",
+    "city": "Landkreis Märkisch-Oderland\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "FS",
+    "city": "Landkreis Freising\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "FT",
+    "city": "Stadt Frankenthal (Pfalz)\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "FTL",
+    "city": "Landkreis Sächsische Schweiz-Osterzgebirge\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "FÜ",
+    "city": "Stadt Fürth\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "FÜS",
+    "city": "Landkreis Ostallgäu\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "FW",
+    "city": "Landkreis Oder-Spree\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "FZ",
+    "city": "Schwalm-Eder-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "G",
+    "city": "Stadt Gera\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "GA",
+    "city": "Altmarkkreis Salzwedel\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "GAN",
+    "city": "Landkreis Northeim\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "GAP",
+    "city": "Landkreis Garmisch-Partenkirchen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "GC",
+    "city": "Landkreis Zwickau\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "GD",
+    "city": "Ostalbkreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "GDB",
+    "city": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "GE",
+    "city": "Stadt Gelsenkirchen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "GEL",
+    "city": "Kreis Kleve\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "GEO",
+    "city": "Landkreis Haßberge\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "GER",
+    "city": "Landkreis Germersheim\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "GF",
+    "city": "Landkreis Gifhorn\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "GG",
+    "city": "Kreis Groß-Gerau\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "GHA",
+    "city": "Landkreis Leipzig\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "GHC",
+    "city": "Landkreis Wittenberg\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "GI",
+    "city": "Landkreis Gießen\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "GK",
+    "city": "Kreis Heinsberg\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "GL",
+    "city": "Rheinisch-Bergischer Kreis\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "GLA",
+    "city": "Kreis Recklinghausen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "GM",
+    "city": "Oberbergischer Kreis\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "GMN",
+    "city": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "GN",
+    "city": "Main-Kinzig-Kreis ohne die Stadt Hanau\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "GNT",
+    "city": "Landkreis Jerichower Land\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "GÖ",
+    "city": "Landkreis Göttingen\nStadt Göttingen\nübriger Landkreis\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "GOA",
+    "city": "Rhein-Hunsrück-Kreis\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "GOH",
+    "city": "Rhein-Lahn-Kreis\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "GP",
+    "city": "Landkreis Göppingen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "GR",
+    "city": "Landkreis Görlitz\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "GRA",
+    "city": "Landkreis Freyung-Grafenau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "GRH",
+    "city": "Landkreis Meißen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "GRI",
+    "city": "Landkreis Rottal-Inn\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "GRM",
+    "city": "Landkreis Leipzig\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "GRZ",
+    "city": "Landkreis Greiz\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "GS",
+    "city": "Landkreis Goslar\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "GT",
+    "city": "Kreis Gütersloh\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "GTH",
+    "city": "Landkreis Gotha\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "GÜ",
+    "city": "Landkreis Rostock\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "GUB",
+    "city": "Landkreis Spree-Neiße\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "GUN",
+    "city": "Landkreis Weißenburg-Gunzenhausen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "GV",
+    "city": "Rhein-Kreis Neuss\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "GVM",
+    "city": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "GW",
+    "city": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "GZ",
+    "city": "Landkreis Günzburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "H",
+    "city": "Region Hannover\nStadt Hannover\nübrige Region\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "HA",
+    "city": "Stadt Hagen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "HAB",
+    "city": "Landkreis Bad Kissingen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "HAL",
+    "city": "Stadt Halle (Saale)\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "HAM",
+    "city": "Stadt Hamm\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "HAS",
+    "city": "Landkreis Haßberge\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "HB",
+    "city": "Stadt Bremen, Senat und Bürgerschaft\n",
+    "state": "Bremen"
+  },
+  {
+    "code": "HBN",
+    "city": "Landkreis Hildburghausen\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "HBS",
+    "city": "Landkreis Harz\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "HC",
+    "city": "Landkreis Mittelsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "HCH",
+    "city": "Landkreis Freudenstadt\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "HD",
+    "city": "Stadt Heidelberg\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "HDH",
+    "city": "Landkreis Heidenheim\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "HDL",
+    "city": "Landkreis Börde\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "HE",
+    "city": "Landkreis Helmstedt\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "HEB",
+    "city": "Landkreis Nürnberger Land\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "HEF",
+    "city": "Landkreis Hersfeld-Rotenburg\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "HEI",
+    "city": "Kreis Dithmarschen\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "HEL",
+    "city": "Hessen, Landesregierung und Landtag\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "HER",
+    "city": "Stadt Herne\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "HET",
+    "city": "Landkreis Mansfeld-Südharz\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "HF",
+    "city": "Kreis Herford\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "HG",
+    "city": "Hochtaunuskreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "HGN",
+    "city": "Landkreis Ludwigslust-Parchim\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "HGW",
+    "city": "Stadt Greifswald (große kreisangehörige Stadt im Landkreis Vorpommern-Greifswald)\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "HH",
+    "city": "Freie und Hansestadt Hamburg, Senat und Bürgerschaft\n",
+    "state": "Hamburg"
+  },
+  {
+    "code": "HHM",
+    "city": "Burgenlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "HI",
+    "city": "Landkreis Hildesheim\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "HIG",
+    "city": "Landkreis Eichsfeld\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "HIP",
+    "city": "Landkreis Roth\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "HK",
+    "city": "Landkreis Heidekreis\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "HL",
+    "city": "Stadt Lübeck\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "HM",
+    "city": "Landkreis Hameln-Pyrmont\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "HMÜ",
+    "city": "Landkreis Göttingen ohne die Stadt Göttingen\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "HN",
+    "city": "Stadt Heilbronn\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "HO",
+    "city": "Stadt Hof\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "HOG",
+    "city": "Landkreis Kassel\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "HOH",
+    "city": "Landkreis Haßberge\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "HOL",
+    "city": "Landkreis Holzminden\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "HOM",
+    "city": "Saarpfalz-Kreis ohne die Stadt St. Ingbert\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "HOR",
+    "city": "Landkreis Freudenstadt\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "HÖS",
+    "city": "Landkreis Erlangen-Höchstadt\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "HOT",
+    "city": "Landkreis Zwickau\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "HP",
+    "city": "Landkreis Bergstraße\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "HR",
+    "city": "Schwalm-Eder-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "HRO",
+    "city": "Stadt Rostock\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "HS",
+    "city": "Kreis Heinsberg\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "HSK",
+    "city": "Hochsauerlandkreis\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "HST",
+    "city": "Stadt Stralsund (große kreisangehörige Stadt im Landkreis Vorpommern-Rügen)\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "HU",
+    "city": "Stadt Hanau (Sonderstatusstadt im Main-Kinzig-Kreis)\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "HV",
+    "city": "Landkreis Stendal\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "HVL",
+    "city": "Landkreis Havelland\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "HWI",
+    "city": "Stadt Wismar (große kreisangehörige Stadt im Landkreis Nordwestmecklenburg)\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "HX",
+    "city": "Kreis Höxter\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "HY",
+    "city": "Landkreis Bautzen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "HZ",
+    "city": "Landkreis Harz\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "IGB",
+    "city": "Stadt St. Ingbert (Mittelstadt im Saarpfalz-Kreis)\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "IK",
+    "city": "Ilm-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "IL",
+    "city": "Ilm-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "ILL",
+    "city": "Landkreis Neu-Ulm\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "IN",
+    "city": "Stadt Ingolstadt\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "IZ",
+    "city": "Kreis Steinburg\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "J",
+    "city": "Stadt Jena\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "JB",
+    "city": "Landkreis Teltow-Fläming\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "JE",
+    "city": "Landkreis Wittenberg\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "JL",
+    "city": "Landkreis Jerichower Land\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "JÜL",
+    "city": "Kreis Düren\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "K",
+    "city": "Stadt Köln\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "KA",
+    "city": "Stadt Karlsruhe\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "KB",
+    "city": "Landkreis Waldeck-Frankenberg\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "KC",
+    "city": "Landkreis Kronach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KE",
+    "city": "Stadt Kempten (Allgäu)\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KEH",
+    "city": "Landkreis Kelheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KEL",
+    "city": "Ortenaukreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "KEM",
+    "city": "Landkreis Bayreuth\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KF",
+    "city": "Stadt Kaufbeuren\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KG",
+    "city": "Landkreis Bad Kissingen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KH",
+    "city": "Landkreis Bad Kreuznach\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "KI",
+    "city": "Stadt Kiel\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "KIB",
+    "city": "Donnersbergkreis\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "KK",
+    "city": "Kreis Viersen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "KL",
+    "city": "Stadt Kaiserslautern\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "KLE",
+    "city": "Kreis Kleve\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "KLZ",
+    "city": "Altmarkkreis Salzwedel\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "KM",
+    "city": "Landkreis Bautzen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "KN",
+    "city": "Landkreis Konstanz ohne die Gemeinde Büsingen am Hochrhein\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "KO",
+    "city": "Stadt Koblenz\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "KÖN",
+    "city": "Landkreis Rhön-Grabfeld\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KÖT",
+    "city": "Landkreis Anhalt-Bitterfeld\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "KÖZ",
+    "city": "Landkreis Cham\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KR",
+    "city": "Stadt Krefeld\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "KRU",
+    "city": "Landkreis Günzburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KS",
+    "city": "Landkreis Kassel und Stadt Kassel\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "KT",
+    "city": "Landkreis Kitzingen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KU",
+    "city": "Landkreis Kulmbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "KÜN",
+    "city": "Hohenlohekreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "KUS",
+    "city": "Landkreis Kusel\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "KW",
+    "city": "Landkreis Dahme-Spreewald\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "KY",
+    "city": "Landkreis Ostprignitz-Ruppin\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "KYF",
+    "city": "Kyffhäuserkreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "L",
+    "city": "Stadt Leipzig\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "LA",
+    "city": "Stadt Landshut\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "LAN",
+    "city": "Landkreis Dingolfing-Landau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "LAU",
+    "city": "Landkreis Nürnberger Land\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "LB",
+    "city": "Landkreis Ludwigsburg\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "LBS",
+    "city": "Saale-Orla-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "LBZ",
+    "city": "Landkreis Ludwigslust-Parchim\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "LC",
+    "city": "Landkreis Dahme-Spreewald\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "LD",
+    "city": "Stadt Landau in der Pfalz\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "LDK",
+    "city": "Lahn-Dill-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "LDS",
+    "city": "Landkreis Dahme-Spreewald\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "LEO",
+    "city": "Landkreis Böblingen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "LER",
+    "city": "Landkreis Leer\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "LEV",
+    "city": "Stadt Leverkusen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "LF",
+    "city": "Landkreis Altötting\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "LG",
+    "city": "Landkreis Lüneburg\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "LH",
+    "city": "Kreis Coesfeld\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "LI",
+    "city": "Landkreis Lindau (Bodensee)\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "LIB",
+    "city": "Landkreis Elbe-Elster\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "LIF",
+    "city": "Landkreis Lichtenfels\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "LIP",
+    "city": "Kreis Lippe\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "LK",
+    "city": "Kreis Minden-Lübbecke\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "LL",
+    "city": "Landkreis Landsberg am Lech\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "LM",
+    "city": "Landkreis Limburg-Weilburg\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "LN",
+    "city": "Landkreis Dahme-Spreewald\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "LÖ",
+    "city": "Landkreis Lörrach\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "LÖB",
+    "city": "Landkreis Görlitz\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "LOS",
+    "city": "Landkreis Oder-Spree\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "LP",
+    "city": "Kreis Soest\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "LR",
+    "city": "Ortenaukreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "LRO",
+    "city": "Landkreis Rostock\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "LSA",
+    "city": "Sachsen-Anhalt, Landesregierung, Landtag und Polizei[2]\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "LSN",
+    "city": "Sachsen, Landesregierung und Landtag\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "LSZ",
+    "city": "Unstrut-Hainich-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "LU",
+    "city": "Stadt Ludwigshafen am Rhein\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "LÜN",
+    "city": "Kreis Unna\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "LUK",
+    "city": "Landkreis Teltow-Fläming\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "LUP",
+    "city": "Landkreis Ludwigslust-Parchim\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "LWL",
+    "city": "Landkreis Ludwigslust-Parchim\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "M",
+    "city": "Stadt München\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MA",
+    "city": "Stadt Mannheim\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "MAB",
+    "city": "Erzgebirgskreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "MAI",
+    "city": "Landkreis Kelheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MAK",
+    "city": "Landkreis Wunsiedel im Fichtelgebirge\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MAL",
+    "city": "Landkreis Landshut\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MB",
+    "city": "Landkreis Miesbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MC",
+    "city": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "MD",
+    "city": "Stadt Magdeburg\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "ME",
+    "city": "Kreis Mettmann\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "MED",
+    "city": "Kreis Dithmarschen\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "MEG",
+    "city": "Schwalm-Eder-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "MEI",
+    "city": "Landkreis Meißen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "MEK",
+    "city": "Erzgebirgskreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "MEL",
+    "city": "Landkreis Osnabrück\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "MER",
+    "city": "Saalekreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "MET",
+    "city": "Landkreis Rhön-Grabfeld\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MG",
+    "city": "Stadt Mönchengladbach\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "MGH",
+    "city": "Main-Tauber-Kreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "MGN",
+    "city": "Landkreis Schmalkalden-Meiningen\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "MH",
+    "city": "Stadt Mülheim an der Ruhr\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "MHL",
+    "city": "Unstrut-Hainich-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "MI",
+    "city": "Kreis Minden-Lübbecke\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "MIL",
+    "city": "Landkreis Miltenberg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MK",
+    "city": "Märkischer Kreis\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "MKK",
+    "city": "Main-Kinzig-Kreis ohne die Stadt Hanau\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "ML",
+    "city": "Landkreis Mansfeld-Südharz\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "MM",
+    "city": "Stadt Memmingen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MN",
+    "city": "Landkreis Unterallgäu\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MO",
+    "city": "Kreis Wesel\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "MOD",
+    "city": "Landkreis Ostallgäu\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MOL",
+    "city": "Landkreis Märkisch-Oderland\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "MON",
+    "city": "Städteregion Aachen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "MOS",
+    "city": "Neckar-Odenwald-Kreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "MQ",
+    "city": "Saalekreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "MR",
+    "city": "Landkreis Marburg-Biedenkopf\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "MS",
+    "city": "Stadt Münster\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "MSE",
+    "city": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "MSH",
+    "city": "Landkreis Mansfeld-Südharz\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "MSP",
+    "city": "Landkreis Main-Spessart\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MST",
+    "city": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "MTK",
+    "city": "Main-Taunus-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "MTL",
+    "city": "Landkreis Leipzig\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "MUC",
+    "city": "Stadt München\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MÜ",
+    "city": "Landkreis Mühldorf am Inn\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MÜB",
+    "city": "Landkreis Bayreuth\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "MÜL",
+    "city": "Landkreis Breisgau-Hochschwarzwald\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "MÜR",
+    "city": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "MVL",
+    "city": "Mecklenburg-Vorpommern, Landesregierung, Landtag und Polizei[2]\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "MW",
+    "city": "Landkreis Mittelsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "MY",
+    "city": "Landkreis Mayen-Koblenz\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "MYK",
+    "city": "Landkreis Mayen-Koblenz\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "MZ",
+    "city": "Stadt Mainz\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "MZG",
+    "city": "Landkreis Merzig-Wadern\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "N",
+    "city": "Stadt Nürnberg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NAB",
+    "city": "Landkreis Amberg-Sulzbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NAI",
+    "city": "Landkreis Hof\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NAU",
+    "city": "Landkreis Havelland\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "NB",
+    "city": "Stadt Neubrandenburg (große kreisangehörige Stadt im Landkreis Mecklenburgische Seenplatte)\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "ND",
+    "city": "Landkreis Neuburg-Schrobenhausen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NDH",
+    "city": "Landkreis Nordhausen\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "NE",
+    "city": "Rhein-Kreis Neuss\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "NEA",
+    "city": "Landkreis Neustadt an der Aisch-Bad Windsheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NEB",
+    "city": "Burgenlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "NEC",
+    "city": "Stadt Coburg und Landkreis Coburg (→ Zweckverband Zulassungsstelle Coburg)\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NEN",
+    "city": "Landkreis Schwandorf\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NES",
+    "city": "Landkreis Rhön-Grabfeld\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NEU",
+    "city": "Landkreis Breisgau-Hochschwarzwald\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "NEW",
+    "city": "Landkreis Neustadt an der Waldnaab\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NF",
+    "city": "Kreis Nordfriesland\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "NH",
+    "city": "Landkreis Sonneberg\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "NI",
+    "city": "Landkreis Nienburg/Weser\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "NK",
+    "city": "Landkreis Neunkirchen\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "NL",
+    "city": "Niedersachsen, Landesregierung und Landtag\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "NM",
+    "city": "Landkreis Neumarkt in der Oberpfalz\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NMB",
+    "city": "Burgenlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "NMS",
+    "city": "Stadt Neumünster\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "NÖ",
+    "city": "Landkreis Donau-Ries\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NOH",
+    "city": "Landkreis Grafschaft Bentheim\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "NOL",
+    "city": "Landkreis Görlitz\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "NOM",
+    "city": "Landkreis Northeim\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "NOR",
+    "city": "Landkreis Aurich\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "NP",
+    "city": "Landkreis Ostprignitz-Ruppin\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "NR",
+    "city": "Landkreis Neuwied\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "NRW",
+    "city": "Nordrhein-Westfalen, Landesregierung, Landtag und Polizei[2]\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "NT",
+    "city": "Landkreis Esslingen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "NU",
+    "city": "Landkreis Neu-Ulm\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "NVP",
+    "city": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "NW",
+    "city": "Stadt Neustadt an der Weinstraße\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "NWM",
+    "city": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "NY",
+    "city": "Landkreis Görlitz\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "NZ",
+    "city": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "OA",
+    "city": "Landkreis Oberallgäu\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "OAL",
+    "city": "Landkreis Ostallgäu\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "OB",
+    "city": "Stadt Oberhausen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "OBB",
+    "city": "Landkreis Miltenberg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "OBG",
+    "city": "Landkreis Stendal\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "OC",
+    "city": "Landkreis Börde\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "OCH",
+    "city": "Landkreis Würzburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "OD",
+    "city": "Kreis Stormarn\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "OE",
+    "city": "Kreis Olpe\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "OF",
+    "city": "Landkreis Offenbach und Stadt Offenbach am Main\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "OG",
+    "city": "Ortenaukreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "OH",
+    "city": "Kreis Ostholstein\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "OHA",
+    "city": "Landkreis Göttingen ohne die Stadt Göttingen\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "ÖHR",
+    "city": "Hohenlohekreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "OHV",
+    "city": "Landkreis Oberhavel\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "OHZ",
+    "city": "Landkreis Osterholz\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "OK",
+    "city": "Landkreis Börde\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "OL",
+    "city": "Stadt Oldenburg\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "OP",
+    "city": "Stadt Leverkusen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "OPR",
+    "city": "Landkreis Ostprignitz-Ruppin\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "OS",
+    "city": "Stadt Osnabrück\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "OSL",
+    "city": "Landkreis Oberspreewald-Lausitz\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "OTW",
+    "city": "Landkreis Neunkirchen\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "OVI",
+    "city": "Landkreis Schwandorf\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "OVL",
+    "city": "Vogtlandkreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "OZ",
+    "city": "Landkreis Nordsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "P",
+    "city": "Stadt Potsdam\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "PA",
+    "city": "Stadt Passau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "PAF",
+    "city": "Landkreis Pfaffenhofen an der Ilm\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "PAN",
+    "city": "Landkreis Rottal-Inn\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "PAR",
+    "city": "Landkreis Kelheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "PB",
+    "city": "Kreis Paderborn\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "PCH",
+    "city": "Landkreis Ludwigslust-Parchim\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "PE",
+    "city": "Landkreis Peine\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "PEG",
+    "city": "Landkreis Bayreuth\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "PF",
+    "city": "Stadt Pforzheim\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "PI",
+    "city": "Kreis Pinneberg\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "PIR",
+    "city": "Landkreis Sächsische Schweiz-Osterzgebirge\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "PL",
+    "city": "Vogtlandkreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "PLÖ",
+    "city": "Kreis Plön\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "PM",
+    "city": "Landkreis Potsdam-Mittelmark\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "PN",
+    "city": "Saale-Orla-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "PR",
+    "city": "Landkreis Prignitz\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "PRÜ",
+    "city": "Eifelkreis Bitburg-Prüm\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "PS",
+    "city": "Stadt Pirmasens\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "PW",
+    "city": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "PZ",
+    "city": "Landkreis Uckermark\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "QFT",
+    "city": "Saalekreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "QLB",
+    "city": "Landkreis Harz\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "R",
+    "city": "Stadt Regensburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "RA",
+    "city": "Landkreis Rastatt\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "RC",
+    "city": "Vogtlandkreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "RD",
+    "city": "Kreis Rendsburg-Eckernförde\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "RDG",
+    "city": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "RE",
+    "city": "Kreis Recklinghausen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "REG",
+    "city": "Landkreis Regen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "REH",
+    "city": "Landkreis Hof\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "REI",
+    "city": "Landkreis Berchtesgadener Land\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "RG",
+    "city": "Landkreis Meißen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "RH",
+    "city": "Landkreis Roth\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "RI",
+    "city": "Landkreis Schaumburg\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "RID",
+    "city": "Landkreis Kelheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "RIE",
+    "city": "Landkreis Meißen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "RL",
+    "city": "Landkreis Mittelsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "RM",
+    "city": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "RN",
+    "city": "Landkreis Havelland\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "RO",
+    "city": "Stadt Rosenheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ROD",
+    "city": "Landkreis Cham\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ROF",
+    "city": "Landkreis Hersfeld-Rotenburg\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "ROK",
+    "city": "Donnersbergkreis\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "ROL",
+    "city": "Landkreis Kelheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ROS",
+    "city": "Landkreis Rostock\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "ROT",
+    "city": "Landkreis Ansbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "ROW",
+    "city": "Landkreis Rotenburg (Wümme)\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "RP",
+    "city": "Rhein-Pfalz-Kreis\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "RPL",
+    "city": "Rheinland-Pfalz, Landesregierung, Landtag und Polizei[2]\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "RS",
+    "city": "Stadt Remscheid\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "RSL",
+    "city": "Stadt Dessau-Roßlau\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "RT",
+    "city": "Landkreis Reutlingen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "RU",
+    "city": "Landkreis Saalfeld-Rudolstadt\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "RÜD",
+    "city": "Rheingau-Taunus-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "RÜG",
+    "city": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "RV",
+    "city": "Landkreis Ravensburg\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "RW",
+    "city": "Landkreis Rottweil\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "RZ",
+    "city": "Kreis Herzogtum Lauenburg\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "S",
+    "city": "Stadt Stuttgart\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "SAB",
+    "city": "Landkreis Trier-Saarburg\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "SAD",
+    "city": "Landkreis Schwandorf\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SÄK",
+    "city": "Landkreis Waldshut\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "SAL",
+    "city": "Saarland, Landesregierung, Landtag und Polizei[2]\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "SAN",
+    "city": "Landkreis Hof\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SAW",
+    "city": "Altmarkkreis Salzwedel\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "SB",
+    "city": "Regionalverband Saarbrücken ohne die Stadt Völklingen\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "SBG",
+    "city": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "SBK",
+    "city": "Salzlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "SC",
+    "city": "Stadt Schwabach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SCZ",
+    "city": "Saale-Orla-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SDH",
+    "city": "Kyffhäuserkreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SDL",
+    "city": "Landkreis Stendal\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "SDT",
+    "city": "Landkreis Uckermark\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "SE",
+    "city": "Kreis Segeberg\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "SEB",
+    "city": "Landkreis Sächsische Schweiz-Osterzgebirge\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "SEE",
+    "city": "Landkreis Märkisch-Oderland\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "SEF",
+    "city": "Landkreis Neustadt an der Aisch-Bad Windsheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SEL",
+    "city": "Landkreis Wunsiedel im Fichtelgebirge\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SFB",
+    "city": "Landkreis Oberspreewald-Lausitz\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "SFT",
+    "city": "Salzlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "SG",
+    "city": "Stadt Solingen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "SGH",
+    "city": "Landkreis Mansfeld-Südharz\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "SH",
+    "city": "Schleswig-Holstein, Landesregierung, Landtag und Polizei[2]\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "SHA",
+    "city": "Landkreis Schwäbisch Hall\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "SHG",
+    "city": "Landkreis Schaumburg\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "SHK",
+    "city": "Saale-Holzland-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SHL",
+    "city": "Stadt Suhl\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SI",
+    "city": "Kreis Siegen-Wittgenstein\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "SIG",
+    "city": "Landkreis Sigmaringen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "SIM",
+    "city": "Rhein-Hunsrück-Kreis\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "SK",
+    "city": "Saalekreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "SL",
+    "city": "Kreis Schleswig-Flensburg\n",
+    "state": "Schleswig-Holstein"
+  },
+  {
+    "code": "SLE",
+    "city": "Kreis Düren\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "SLF",
+    "city": "Landkreis Saalfeld-Rudolstadt\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SLG",
+    "city": "Landkreis Ravensburg\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "SLK",
+    "city": "Salzlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "SLN",
+    "city": "Landkreis Altenburger Land\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SLS",
+    "city": "Landkreis Saarlouis\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "SLÜ",
+    "city": "Main-Kinzig-Kreis ohne die Stadt Hanau\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "SLZ",
+    "city": "Wartburgkreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SM",
+    "city": "Landkreis Schmalkalden-Meiningen\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SMÜ",
+    "city": "Landkreis Augsburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SN",
+    "city": "Stadt Schwerin\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "SO",
+    "city": "Kreis Soest\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "SOB",
+    "city": "Landkreis Neuburg-Schrobenhausen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SOG",
+    "city": "Landkreis Weilheim-Schongau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SOK",
+    "city": "Saale-Orla-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SÖM",
+    "city": "Landkreis Sömmerda\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SON",
+    "city": "Landkreis Sonneberg\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "SP",
+    "city": "Stadt Speyer\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "SPB",
+    "city": "Landkreis Spree-Neiße\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "SPN",
+    "city": "Landkreis Spree-Neiße\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "SR",
+    "city": "Landkreis Straubing-Bogen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SRB",
+    "city": "Landkreis Märkisch-Oderland\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "SRO",
+    "city": "Saale-Holzland-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "ST",
+    "city": "Kreis Steinfurt\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "STA",
+    "city": "Landkreis Starnberg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "STB",
+    "city": "Landkreis Ludwigslust-Parchim\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "STD",
+    "city": "Landkreis Stade\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "STE",
+    "city": "Landkreis Lichtenfels\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "STL",
+    "city": "Erzgebirgskreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "STO",
+    "city": "Landkreis Konstanz\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "SU",
+    "city": "Rhein-Sieg-Kreis\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "SUL",
+    "city": "Landkreis Amberg-Sulzbach\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SÜW",
+    "city": "Landkreis Südliche Weinstraße\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "SW",
+    "city": "Stadt Schweinfurt\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "SWA",
+    "city": "Rheingau-Taunus-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "SY",
+    "city": "Landkreis Diepholz\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "SZ",
+    "city": "Stadt Salzgitter\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "SZB",
+    "city": "Erzgebirgskreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "TBB",
+    "city": "Main-Tauber-Kreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "TDO",
+    "city": "Landkreis Nordsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "TE",
+    "city": "Kreis Steinfurt\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "TET",
+    "city": "Landkreis Rostock\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "TF",
+    "city": "Landkreis Teltow-Fläming\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "TG",
+    "city": "Landkreis Nordsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "THL",
+    "city": "Thüringen, Landesregierung und Landtag\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "THW",
+    "city": "Bundesanstalt Technisches Hilfswerk\n",
+    "state": "bundesweit"
+  },
+  {
+    "code": "TIR",
+    "city": "Landkreis Tirschenreuth\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "TO",
+    "city": "Landkreis Nordsachsen\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "TÖL",
+    "city": "Landkreis Bad Tölz-Wolfratshausen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "TP",
+    "city": "Landkreis Uckermark\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "TR",
+    "city": "Landkreis Trier-Saarburg und Stadt Trier\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "TS",
+    "city": "Landkreis Traunstein\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "TT",
+    "city": "Bodenseekreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "TÜ",
+    "city": "Landkreis Tübingen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "TUT",
+    "city": "Landkreis Tuttlingen\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "ÜB",
+    "city": "Bodenseekreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "UE",
+    "city": "Landkreis Uelzen\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "UEM",
+    "city": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "UFF",
+    "city": "Landkreis Neustadt an der Aisch-Bad Windsheim\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "UH",
+    "city": "Unstrut-Hainich-Kreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "UL",
+    "city": "Stadt Ulm\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "UM",
+    "city": "Landkreis Uckermark\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "UN",
+    "city": "Kreis Unna\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "USI",
+    "city": "Hochtaunuskreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "V",
+    "city": "Vogtlandkreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "VAI",
+    "city": "Landkreis Ludwigsburg\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "VB",
+    "city": "Vogelsbergkreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "VEC",
+    "city": "Landkreis Vechta\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "VER",
+    "city": "Landkreis Verden\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "VG",
+    "city": "Landkreis Vorpommern-Greifswald\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "VIB",
+    "city": "Landkreis Landshut\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "VIE",
+    "city": "Kreis Viersen\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "VIT",
+    "city": "Landkreis Regen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "VK",
+    "city": "Stadt Völklingen (Mittelstadt im Regionalverband Saarbrücken)\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "VOH",
+    "city": "Landkreis Neustadt an der Waldnaab\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "VR",
+    "city": "Landkreis Vorpommern-Rügen ohne die Stadt Stralsund\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "VS",
+    "city": "Schwarzwald-Baar-Kreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "W",
+    "city": "Stadt Wuppertal\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "WA",
+    "city": "Landkreis Waldeck-Frankenberg\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "WAF",
+    "city": "Kreis Warendorf\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "WAK",
+    "city": "Wartburgkreis\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "WAN",
+    "city": "Stadt Herne\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "WAR",
+    "city": "Kreis Höxter\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "WAT",
+    "city": "Stadt Bochum\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "WB",
+    "city": "Landkreis Wittenberg\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "WBS",
+    "city": "Landkreis Eichsfeld\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "WDA",
+    "city": "Landkreis Zwickau\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "WE",
+    "city": "Stadt Weimar\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "WEL",
+    "city": "Landkreis Limburg-Weilburg\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "WEN",
+    "city": "Stadt Weiden in der Oberpfalz\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WER",
+    "city": "Landkreis Augsburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WES",
+    "city": "Kreis Wesel\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "WF",
+    "city": "Landkreis Wolfenbüttel\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "WG",
+    "city": "Landkreis Ravensburg\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "WHV",
+    "city": "Stadt Wilhelmshaven\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "WI",
+    "city": "Stadt Wiesbaden\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "WIL",
+    "city": "Landkreis Bernkastel-Wittlich\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "WIS",
+    "city": "Landkreis Nordwestmecklenburg ohne die Stadt Wismar\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "WIT",
+    "city": "Ennepe-Ruhr-Kreis\n",
+    "state": "Nordrhein-Westfalen"
+  },
+  {
+    "code": "WIZ",
+    "city": "Werra-Meißner-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "WK",
+    "city": "Landkreis Ostprignitz-Ruppin\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "WL",
+    "city": "Landkreis Harburg\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "WLG",
+    "city": "Landkreis Vorpommern-Greifswald ohne die Stadt Greifswald\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "WM",
+    "city": "Landkreis Weilheim-Schongau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WMS",
+    "city": "Landkreis Börde\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "WN",
+    "city": "Rems-Murr-Kreis\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "WND",
+    "city": "Landkreis St. Wendel\n",
+    "state": "Saarland"
+  },
+  {
+    "code": "WO",
+    "city": "Stadt Worms\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "WOB",
+    "city": "Stadt Wolfsburg\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "WOH",
+    "city": "Landkreis Kassel\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "WOL",
+    "city": "Landkreis Freudenstadt\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "WOR",
+    "city": "Landkreis Bad Tölz-Wolfratshausen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WOS",
+    "city": "Landkreis Freyung-Grafenau\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WR",
+    "city": "Landkreis Harz\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "WRN",
+    "city": "Landkreis Mecklenburgische Seenplatte ohne die Stadt Neubrandenburg\n",
+    "state": "Mecklenburg-Vorpommern"
+  },
+  {
+    "code": "WS",
+    "city": "Landkreis Mühldorf a.Inn\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WSF",
+    "city": "Burgenlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "WST",
+    "city": "Landkreis Ammerland\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "WSW",
+    "city": "Landkreis Görlitz\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "WT",
+    "city": "Landkreis Waldshut\n",
+    "state": "Baden-Württemberg"
+  },
+  {
+    "code": "WTL",
+    "city": "Landkreis Osnabrück\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "WTM",
+    "city": "Landkreis Wittmund\n",
+    "state": "Niedersachsen"
+  },
+  {
+    "code": "WÜ",
+    "city": "Stadt Würzburg\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WUG",
+    "city": "Landkreis Weißenburg-Gunzenhausen\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WÜM",
+    "city": "Landkreis Cham\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WUN",
+    "city": "Landkreis Wunsiedel im Fichtelgebirge\n",
+    "state": "Bayern"
+  },
+  {
+    "code": "WUR",
+    "city": "Landkreis Leipzig\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "WW",
+    "city": "Westerwaldkreis\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "WZ",
+    "city": "Lahn-Dill-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "WZL",
+    "city": "Landkreis Börde\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "X",
+    "city": "Internationale Hauptquartiere (NATO)\n",
+    "state": "bundesweit"
+  },
+  {
+    "code": "Z",
+    "city": "Landkreis Zwickau\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "ZE",
+    "city": "Landkreis Anhalt-Bitterfeld\n",
+    "state": "Sachsen-Anhalt"
+  },
+  {
+    "code": "ZEL",
+    "city": "Landkreis Cochem-Zell\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "ZI",
+    "city": "Landkreis Görlitz\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "ZIG",
+    "city": "Schwalm-Eder-Kreis\n",
+    "state": "Hessen"
+  },
+  {
+    "code": "ZP",
+    "city": "Erzgebirgskreis\n",
+    "state": "Sachsen"
+  },
+  {
+    "code": "ZR",
+    "city": "Landkreis Greiz\n",
+    "state": "Thüringen"
+  },
+  {
+    "code": "ZS",
+    "city": "Landkreis Teltow-Fläming\n",
+    "state": "Brandenburg"
+  },
+  {
+    "code": "ZW",
+    "city": "Stadt Zweibrücken\n",
+    "state": "Rheinland-Pfalz"
+  },
+  {
+    "code": "ZZ",
+    "city": "Burgenlandkreis\n",
+    "state": "Sachsen-Anhalt"
+  }
+]
